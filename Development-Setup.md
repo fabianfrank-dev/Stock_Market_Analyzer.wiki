@@ -16,8 +16,8 @@ This guide explains how to set up the project for development and start contribu
 ## 📥 Clone Repository
 
 ```bash
-git clone https://github.com/fabianfrank-ai/LaplandUASexercises.git
-cd LaplandUASexercises/stock_crypto
+git clone https://github.com/fabianfrank-ai/Stock_Market_Analyzer.git
+cd Stock_Market_Analyzer
 ```
 
 ## 🛜 Create virtual environment(optional)
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 ## ▶️ Run the application 
 
 ```bash 
-streamlit run main.py
+streamlit run stock_crypto/main.py
 ```
 
 ## Note
