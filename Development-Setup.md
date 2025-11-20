@@ -40,3 +40,23 @@ streamlit run main.py
 
 ## Note
 If you encounter issues you can use the web-link as well: https://mainpy-ha8s7cwyirhspxlutcnpbv.streamlit.app
+
+# 🌿 Recommended Workflow 
+## Branching Strategy
+main → stable branch, production-ready code <br>
+feature/<name> → new features<br>
+fix/<name> → bug fixes<br>
+docs/<name> → documentation updates<br>
+## Commit Messages<br>
+Use clear, structured commit messages. <br>
+
+## Merge Requests / Pull Requests
+Develop on feature/fix branches<br>
+Open a merge request or pull request to main<br>
+Include description of changes and references to related issues if any<br>
+
+## Notes for Developers
+Always start the Streamlit app from main.py to ensure correct module loading.<br>
+Keep code modular: changes in core, GUI, or data should not break unrelated components.<br>
+Use /data_saved for testing with historical or example data.<br>
+Follow PEP8 coding conventions and include comments with references to official documentation where applicable.<br>
