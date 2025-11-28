@@ -14,7 +14,7 @@ stock_crypto/<br>
 │<br>
 ├── data/<br>
 │   └── fetch_data.py         # fetches data from yahoo finance<br>
-│
+│<br>
 ├── GUI/<br>
 │   ├── colour_coding.py      # colour coding for the heatmaps based on data  <br>         
 │   └── user_interface.py     # creates the user interface and gets user input <br>
