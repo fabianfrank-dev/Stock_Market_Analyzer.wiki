@@ -19,13 +19,20 @@ stock_crypto/<br>
 │   ├── colour_coding.py      # colour coding for the heatmaps based on data  <br>         
 │   └── user_interface.py     # creates the user interface and gets user input <br>
 │<br>
-├── notebooks/ 
+├   notebooks/ 
 │   ├── indicators_guide # explains indicators and their equations further <br>
 │   ├── network_guide # explains the correlation networks further <br>
 │   ├── prediction_methods # explains the prediction further <br>
 │   └── # verdict_guide # explains verdict system further <br>
 └── main.py  # Streamlit UI logic and app entry point<br>
-# 🗃️ Folder Description 
+
+
+ notebooks/ 
+  ├── indicators_guide # explains indicators and their equations further <br>
+  ├── network_guide # explains the correlation networks further <br>
+  ├── prediction_methods # explains the prediction further <br>
+  └── # verdict_guide # explains verdict system further <br>
+
 
 ## 🔷 /core
 Contains the main business logic of the application.
