@@ -19,7 +19,7 @@ stock_crypto/<br>
 │   ├── colour_coding.py      # colour coding for the heatmaps based on data  <br>         
 │   └── user_interface.py     # creates the user interface and gets user input <br>
 │<br>
-├   notebooks/ 
+├   notebooks/ <br>
 │   ├── indicators_guide # explains indicators and their equations further <br>
 │   ├── network_guide # explains the correlation networks further <br>
 │   ├── prediction_methods # explains the prediction further <br>
@@ -88,6 +88,8 @@ This folder contains static data files used for testing, historical analysis, or
 - `correlation_csv` – correlations matrices for readability (redundant, will be removed in next update)
 - `correlations.json` – networking plotly graphs as json
 
+## 🔷 /notebooks
+This folder contains code snippets of complicated modules, trying to explain everything by viusalizing code through jupyter notebooks
 ### Notes
 - These files are read-only and should not be modified directly by users.
 - Any new datasets should be placed here for consistency.
