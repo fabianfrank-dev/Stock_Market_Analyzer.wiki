@@ -10,8 +10,9 @@ stock_crypto/<br>
 │   ├── market_screener.py    # screens the market, creates data for heatmaps and networking graphs(correlations)<br>
 │   ├── network_graphing.py   # plots the correlations in plotly and creates clusters<br>
 │   ├── portfolio.py          # generates portfolio for user-input-data<br>
+│    ├── verdict.py            # Is the main structure of the verdict system and adds the indicator verdicts up<br>
 │   └── prediction.py         # uses easy deterministic predicting method to predict a certain timeframe<br>
-│<br>
+|<br>
 ├── data/<br>
 │   └── fetch_data.py         # fetches data from yahoo finance<br>
 │<br>
@@ -19,19 +20,20 @@ stock_crypto/<br>
 │   ├── colour_coding.py      # colour coding for the heatmaps based on data  <br>         
 │   └── user_interface.py     # creates the user interface and gets user input <br>
 │<br>
-├   notebooks/ <br>
-│   ├── indicators_guide # explains indicators and their equations further <br>
-│   ├── network_guide # explains the correlation networks further <br>
-│   ├── prediction_methods # explains the prediction further <br>
-│   └── # verdict_guide # explains verdict system further <br>
+├── indicators_verdict/<br>
+│   ├── bollinger_verdict.py  # creates a verdict according to the bollinger values <br>
+│   ├── ma_verdict.py         # creates a verdict based on ema and sma indicators<br>
+│    ├── macd_verdict.py      # creates a verdict based on the macd movements, crossovers etc <br>
+│   └── rsi_verdict.py        # uses rsi indicators to create a verdict<br>
+│<br>
 └── main.py  # Streamlit UI logic and app entry point<br>
 
 
  notebooks/ 
-  ├── indicators_guide # explains indicators and their equations further <br>
-  ├── network_guide # explains the correlation networks further <br>
-  ├── prediction_methods # explains the prediction further <br>
-  └── # verdict_guide # explains verdict system further <br>
+  ├── indicators_guide.ipynb # explains indicators and their equations further <br>
+  ├── network_guide.ipynb # explains the correlation networks further <br>
+  ├── prediction_methods.ipynb # explains the prediction further <br>
+  
 
 
 ## 🔷 /core
@@ -57,6 +59,8 @@ Accepts user-provided positions
 Calculates performance and value changes
 ### prediction.py
 Implements a deterministic prediction method to estimate future prices over a defined time window.
+### verdict.py
+It contains the master class of verdicts, it uses the indicators_verdict folder to get verdicts, adds them up and creates a final verdict
 ## 🔷 /data
 
 ### fetch_data.py
@@ -76,16 +80,18 @@ Page navigation and structure
 Streamlit documentation:
 https://docs.streamlit.io/
 
+## 🔷indicators_verdict -> applies to ALL of the files
+Creates a numerical verdict for their respective indicator and returns it to verdict.py
+
 ## 🔷 main.py
 Entry point of the entire application.
 Initializes the Streamlit environment, loads modules, and ties user interactions to backend computations.
 
-## 🔷 `/data_files`
+## 🔷 `/data_saved`
 
 This folder contains static data files used for testing, historical analysis, or caching purposes.
 
 - ` heatmap_parquet` – historical stock price data for S&P 500
-- `correlation_csv` – correlations matrices for readability (redundant, will be removed in next update)
 - `correlations.json` – networking plotly graphs as json
 
 ## 🔷 /notebooks
