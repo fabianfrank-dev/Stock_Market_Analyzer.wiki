@@ -71,6 +71,10 @@ The application follows a **modular structure** with clear separation between:
 4. **Visualization**: Heatmaps, network graphs, charts, and portfolio results rendered in UI  
 5. **Feedback**: Users see results and can adjust input to repeat the cycle
 
+Here you can see how the program files interact with eachother:
+<img width="1117" height="741" alt="stock_market_analyzer_dependency_graph" src="https://github.com/user-attachments/assets/60567ab1-6056-4c0a-8544-9e0e2ff9cfbd" />
+
+
 ---
 
 ## 🔹 Notes for Developers
